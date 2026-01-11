@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Taxi i Transfer Usluge</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background-color: #007bff;
+            padding: 20px;
+            color: white;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.1&auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+        .hero h2 {
+            background-color: rgba(0,0,0,0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #007bff;
+        }
+        .o-nama, .usluge, .kontakt {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .usluge-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .usluga {
+            background-color: #f4f4f4;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 8px;
+            width: 250px;
+            text-align: center;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 500px;
+        }
+        input, textarea {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            padding: 12px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobilna verzija */
+        @media(max-width: 768px) {
+            .usluge-list {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Taxi i Transfer Usluge</h1>
+        <nav>
+            <a href="#home">Početna</a>
+            <a href="#o-nama">O nama</a>
+            <a href="#usluge">Usluge</a>
+            <a href="#kontakt">Kontakt</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>Vaš pouzdan partner za taxi i transfer usluge</h2>
+    </section>
+
+    <section id="o-nama" class="o-nama">
+        <h2>O nama</h2>
+        <p>Mi smo profesionalni prevoznici sa dugogodišnjim iskustvom u pružanju taxi i transfer usluga. Naš cilj je da vam obezbedimo sigurnu i udobnu vožnju po pristupačnim cenama.</p>
+    </section>
+
+    <section id="usluge" class="usluge">
+        <h2>Usluge</h2>
+        <div class="usluge-list">
+            <div class="usluga">
+                <h3>Taxi usluge</h3>
+                <p>Pružamo brzu i pouzdanu taxi uslugu širom grada i okolnih mesta.</p>
+            </div>
+            <div class="usluga">
+                <h3>Transferi</h3>
+                <p>Organizujemo transfer do i od aerodroma, hotela ili drugih destinacija.</p>
+            </div>
+            <div class="usluga">
+                <h3>Specijalne ponude</h3>
+                <p>Kontaktirajte nas za posebne aranžmane i pakete.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontakt" class="kontakt">
+        <h2>Kontaktirajte nas</h2>
+        <form>
+            <input type="text" placeholder="Ime i prezime" required />
+            <input type="email" placeholder="Email" required />
+            <input type="tel" placeholder="Telefon" required />
+            <textarea rows="4" placeholder="Vaš zahtev ili poruka" required></textarea>
+            <button type="submit">Pošalji</button>
+        </form>
+        <p>Telefon: +381 60 1234567</p>
+        <p>Email: info@taxi-transfer.rs</p>
+        <p>Adresa: Ulica primer, Beograd</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Taxi i Transfer Usluge. Sva prava zadržana.</p>
+    </footer>
+</body>
+</html>
